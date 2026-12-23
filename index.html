@@ -61,6 +61,10 @@ nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 .hero .pitch{color:#b9bec8;max-width:46ch;margin:0 0 30px;font-size:17.5px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
 .hero .btn:not(.solid){color:var(--heroInk)}
+.open{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 28px;font-size:16px}
+.open b{margin-right:2px}
+.open a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--heroInk);color:var(--hero);font-weight:700;text-decoration:none;white-space:nowrap}
+.open a:hover{background:#fff}
 .where{display:flex;flex-wrap:wrap;gap:6px 22px;color:#9aa1ad;font-size:14.5px}
 .stage{justify-self:center;width:min(100%,360px)}
 .portrait{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:26px;box-shadow:0 30px 60px #0008}
@@ -183,6 +187,7 @@ footer{background:var(--hero);color:#7d8491;font-size:13.5px;padding:0 max(5vw,1
       <h1>Behruz Bahromov</h1>
       <p class="role" data-t="role">Performance &amp; social media marketer</p>
       <p class="pitch" data-t="pitch"></p>
+      <div class="open"><b data-t="openTo"></b><a href="#hire" data-t="o1"></a><a href="#hire" data-t="o2"></a><a href="#hire" data-t="o3"></a></div>
       <div class="cta">
         <a class="btn solid" href="#contact" data-t="ctaProject">Start a project</a>
         <a class="btn" href="Behruz_Bahromov_CV.pdf" download="Behruz_Bahromov_CV.pdf" data-t="ctaCV">Download CV</a>
@@ -303,7 +308,7 @@ const T={
 en:{nWork:'Work',nReels:'Reels',nAds:'Ad results',nHire:'Work with me',nAbout:'Experience',nContact:'Contact',
 role:'Performance & social media marketer',
 pitch:'I run Meta Ads and Instagram for businesses and measure the result in enrolments and sales, not likes. Education, auto retail and agency projects across Uzbekistan.',
-ctaProject:'Start a project',ctaCV:'Download CV',loc:'Dubai, UAE',langs:'English · Russian · Uzbek',reelTag:'Reel for DaF',
+openTo:'Open to:',o1:'Internships',o2:'In-house roles',o3:'Freelance projects',ctaProject:'Start a project',ctaCV:'Download CV',loc:'Dubai, UAE',langs:'English · Russian · Uzbek',reelTag:'Reel for DaF',
 p1:'students enrolled for two language centres',p2:'in tuition paid by those students',p3:'cars sold in 3 months for a car reseller',p4:'Telegram users in 2 weeks for a marketing agency',
 workH:'Selected work',workL:'Four projects, each with what I did and what it brought the business.',
 reelsH:'Reels from my projects',reelsL:'Vertical video built for ads: a hook in the first 3 seconds, subtitles and a clear next step. Tap to play with sound.',play:'Play',seeIg:'See the account on Instagram ↗',
@@ -312,8 +317,8 @@ kConv:'of leads turn into paying customers',kLeads:'leads from lead-form campaig
 th1:'Campaign',th2:'Goal',th3:'Results',th4:'Cost per result',th5:'Spent',total:'Lead-form campaigns, total',note:'Figures from Meta Ads Manager. Campaign names translated.',
 gLead:'Lead form',gMsg:'Messages',gTraffic:'Traffic',uLead:'leads',uConv:'conversations',uView:'page views',
 hireH:'Work with me',hireL:'Two ways to work together, with the same person and the same results either way.',
-aH:'For agencies and in-house teams',aSub:'Looking for a full-time role as an SMM or performance marketing specialist in Dubai. Also open to internships.',
-bH:'For businesses',bSub:'Freelance projects, especially lead generation for education and service businesses.',
+aH:'Internships and in-house roles',aSub:'Looking for an internship or a full-time role in SMM or performance marketing in Dubai.',
+bH:'Freelance projects',bSub:'For businesses, especially lead generation for education and services.',
 price:'Pricing on request, based on scope and ad budget.',wa:"Hi Behruz, I'd like to discuss a project.",
 expH:'Experience',eduH:'Education',uow:"Bachelor's degree, starting January 2027",acca:'Business & Technology, Management Accounting: passed',toolsH:'Tools',langH:'Languages',
 langLine:'Uzbek native · Russian fluent · English fluent',
@@ -326,7 +331,7 @@ jobs:[['SMM & Meta Ads specialist, freelance','2024 – present · education, au
 ru:{nWork:'Проекты',nReels:'Reels',nAds:'Реклама',nHire:'Сотрудничество',nAbout:'Опыт',nContact:'Связаться',
 role:'Performance- и SMM-маркетолог',
 pitch:'Веду Meta Ads и Instagram для бизнеса и измеряю результат в записях и продажах, а не в лайках. Проекты в образовании, автопродажах и для агентств по всему Узбекистану.',
-ctaProject:'Обсудить проект',ctaCV:'Скачать CV',loc:'Дубай, ОАЭ',langs:'Английский · Русский · Узбекский',reelTag:'Reels для DaF',
+openTo:'Открыт к:',o1:'Стажировкам',o2:'Работе в штате',o3:'Фриланс-проектам',ctaProject:'Обсудить проект',ctaCV:'Скачать CV',loc:'Дубай, ОАЭ',langs:'Английский · Русский · Узбекский',reelTag:'Reels для DaF',
 p1:'студентов записались в два языковых центра',p2:'оплатили эти студенты за обучение',p3:'автомобилей продано за 3 месяца',p4:'пользователей в Telegram за 2 недели для агентства',
 workH:'Избранные проекты',workL:'Четыре проекта: что я сделал и что это дало бизнесу.',
 reelsH:'Reels из моих проектов',reelsL:'Вертикальные видео для рекламы: хук в первые 3 секунды, субтитры и понятный следующий шаг. Нажмите, чтобы смотреть со звуком.',play:'Смотреть',seeIg:'Смотреть аккаунт в Instagram ↗',
@@ -335,8 +340,8 @@ kConv:'лидов становятся платящими клиентами',kL
 th1:'Кампания',th2:'Цель',th3:'Результат',th4:'Цена результата',th5:'Расход',total:'Кампании с лид-формами, итого',note:'Данные из Meta Ads Manager. Названия кампаний переведены.',
 gLead:'Лид-форма',gMsg:'Сообщения',gTraffic:'Трафик',uLead:'лидов',uConv:'переписок',uView:'просмотров',
 hireH:'Сотрудничество',hireL:'Два формата работы — тот же человек и тот же результат.',
-aH:'Для агентств и команд',aSub:'Ищу работу на полный день как SMM- или performance-специалист в Дубае. Также открыт к стажировкам.',
-bH:'Для бизнеса',bSub:'Фриланс-проекты, особенно лидогенерация для образования и сферы услуг.',
+aH:'Стажировки и работа в штате',aSub:'Ищу стажировку или работу на полный день в SMM или performance-маркетинге в Дубае.',
+bH:'Фриланс-проекты',bSub:'Для бизнеса, особенно лидогенерация для образования и сферы услуг.',
 price:'Стоимость по запросу — зависит от задач и рекламного бюджета.',wa:'Здравствуйте, Бехруз! Хочу обсудить проект.',
 expH:'Опыт',eduH:'Образование',uow:'Бакалавриат, с января 2027',acca:'Business & Technology, Management Accounting — сданы',toolsH:'Инструменты',langH:'Языки',
 langLine:'Узбекский — родной · Русский — свободно · Английский — свободно',
@@ -349,7 +354,7 @@ jobs:[['SMM- и Meta Ads-специалист, фриланс','2024 — н. в.
 uz:{nWork:'Ishlar',nReels:'Reels',nAds:'Reklama natijalari',nHire:'Hamkorlik',nAbout:'Tajriba',nContact:'Bog‘lanish',
 role:'Performance va SMM marketolog',
 pitch:'Bizneslar uchun Meta Ads va Instagram yuritaman va natijani layklar bilan emas, o‘quvchilar va sotuvlar bilan o‘lchayman. O‘zbekiston bo‘ylab ta’lim, avtosavdo va agentlik loyihalari.',
-ctaProject:'Loyihani muhokama qilish',ctaCV:'CV yuklab olish',loc:'Dubay, BAA',langs:'Ingliz · Rus · O‘zbek',reelTag:'DaF uchun Reels',
+openTo:'Tayyorman:',o1:'Stajirovkaga',o2:'Shtatdagi ishga',o3:'Frilans loyihalarga',ctaProject:'Loyihani muhokama qilish',ctaCV:'CV yuklab olish',loc:'Dubay, BAA',langs:'Ingliz · Rus · O‘zbek',reelTag:'DaF uchun Reels',
 p1:'o‘quvchi ikki til markaziga yozildi',p2:'shu o‘quvchilar o‘qish uchun to‘lagan',p3:'avtomobil 3 oyda sotildi',p4:'Telegram foydalanuvchi 2 haftada agentlik uchun',
 workH:'Tanlangan ishlar',workL:'To‘rtta loyiha: nima qildim va biznesga nima berdi.',
 reelsH:'Loyihalarimdagi Reels',reelsL:'Reklama uchun vertikal videolar: birinchi 3 soniyada hook, subtitrlar va aniq keyingi qadam. Ovoz bilan ko‘rish uchun bosing.',play:'Ko‘rish',seeIg:'Akkauntni Instagram’da ko‘rish ↗',
@@ -358,8 +363,8 @@ kConv:'lidlar to‘lov qiluvchi mijozga aylanadi',kLeads:'lid-forma kampaniyalar
 th1:'Kampaniya',th2:'Maqsad',th3:'Natija',th4:'Natija narxi',th5:'Sarf',total:'Lid-forma kampaniyalari, jami',note:'Ma’lumotlar Meta Ads Manager’dan. Kampaniya nomlari tarjima qilingan.',
 gLead:'Lid-forma',gMsg:'Xabarlar',gTraffic:'Trafik',uLead:'lid',uConv:'yozishma',uView:'sahifa ko‘rishi',
 hireH:'Hamkorlik',hireL:'Ikki xil ishlash formati — bitta odam, bir xil natija.',
-aH:'Agentlik va jamoalar uchun',aSub:'Dubayda SMM yoki performance marketing mutaxassisi sifatida to‘liq stavkali ish qidiryapman. Stajirovkaga ham tayyorman.',
-bH:'Bizneslar uchun',bSub:'Frilans loyihalar, ayniqsa ta’lim va xizmat ko‘rsatish bizneslari uchun lidogeneratsiya.',
+aH:'Stajirovka va shtatdagi ish',aSub:'Dubayda SMM yoki performance marketing bo‘yicha stajirovka yoki to‘liq stavkali ish qidiryapman.',
+bH:'Frilans loyihalar',bSub:'Bizneslar uchun, ayniqsa ta’lim va xizmat ko‘rsatish sohasida lidogeneratsiya.',
 price:'Narxi so‘rov bo‘yicha — vazifa va reklama byudjetiga qarab.',wa:'Assalomu alaykum, Behruz! Loyiha haqida gaplashmoqchiman.',
 expH:'Tajriba',eduH:'Ta’lim',uow:'Bakalavr, 2027-yil yanvardan',acca:'Business & Technology, Management Accounting — topshirilgan',toolsH:'Vositalar',langH:'Tillar',
 langLine:'O‘zbek — ona tili · Rus — erkin · Ingliz — erkin',
